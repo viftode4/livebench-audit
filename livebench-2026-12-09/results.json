@@ -1,0 +1,396 @@
+{
+  "20261014": {
+    "models": 55,
+    "strict_reversals": 0,
+    "reversals_robust_to_nearest_tenth_input_rounding": 0,
+    "deployed_winner_margin_lower_bound_throughout_weight_box": "51/35",
+    "corners": [
+      {
+        "weights": {},
+        "top": [
+          {
+            "model": "claude-fable-5.1",
+            "score": 87.985714
+          },
+          {
+            "model": "claude-opus-5.5",
+            "score": 86.528571
+          },
+          {
+            "model": "gpt-6-astra",
+            "score": 86.142857
+          }
+        ],
+        "winner_guaranteed_under_nearest_tenth_input_rounding": true
+      }
+    ]
+  },
+  "20261025": {
+    "models": 32,
+    "strict_reversals": 7,
+    "reversals_robust_to_nearest_tenth_input_rounding": 4,
+    "deployed_winner_margin_lower_bound_throughout_weight_box": "-13/35",
+    "corners": [
+      {
+        "weights": {
+          "long_agentic": 1.0,
+          "coding": 1.0,
+          "design": 1.0
+        },
+        "top": [
+          {
+            "model": "gpt-6-astra",
+            "score": 86.485714
+          },
+          {
+            "model": "claude-fable-5.1",
+            "score": 86.114286
+          },
+          {
+            "model": "claude-opus-5.5",
+            "score": 85.985714
+          }
+        ],
+        "winner_guaranteed_under_nearest_tenth_input_rounding": true
+      },
+      {
+        "weights": {
+          "long_agentic": 1.0,
+          "coding": 1.0,
+          "design": 1.5
+        },
+        "top": [
+          {
+            "model": "gpt-6-astra",
+            "score": 86.186667
+          },
+          {
+            "model": "claude-opus-5.5",
+            "score": 86.046667
+          },
+          {
+            "model": "claude-fable-5.1",
+            "score": 85.933333
+          }
+        ],
+        "winner_guaranteed_under_nearest_tenth_input_rounding": true
+      },
+      {
+        "weights": {
+          "long_agentic": 1.0,
+          "coding": 1.5,
+          "design": 1.0
+        },
+        "top": [
+          {
+            "model": "gpt-6-astra",
+            "score": 86.966667
+          },
+          {
+            "model": "claude-fable-5.1",
+            "score": 86.886667
+          },
+          {
+            "model": "claude-opus-5.5",
+            "score": 86.673333
+          }
+        ],
+        "winner_guaranteed_under_nearest_tenth_input_rounding": false
+      },
+      {
+        "weights": {
+          "long_agentic": 1.0,
+          "coding": 1.5,
+          "design": 1.5
+        },
+        "top": [
+          {
+            "model": "claude-opus-5.5",
+            "score": 86.6875
+          },
+          {
+            "model": "claude-fable-5.1",
+            "score": 86.66875
+          },
+          {
+            "model": "gpt-6-astra",
+            "score": 86.65625
+          }
+        ],
+        "winner_guaranteed_under_nearest_tenth_input_rounding": false
+      },
+      {
+        "weights": {
+          "long_agentic": 2.0,
+          "coding": 1.0,
+          "design": 1.0
+        },
+        "top": [
+          {
+            "model": "gpt-6-astra",
+            "score": 85.3625
+          },
+          {
+            "model": "claude-fable-5.1",
+            "score": 85.0875
+          },
+          {
+            "model": "claude-opus-5.5",
+            "score": 84.3375
+          }
+        ],
+        "winner_guaranteed_under_nearest_tenth_input_rounding": true
+      },
+      {
+        "weights": {
+          "long_agentic": 2.0,
+          "coding": 1.0,
+          "design": 1.5
+        },
+        "top": [
+          {
+            "model": "gpt-6-astra",
+            "score": 85.164706
+          },
+          {
+            "model": "claude-fable-5.1",
+            "score": 84.988235
+          },
+          {
+            "model": "claude-opus-5.5",
+            "score": 84.488235
+          }
+        ],
+        "winner_guaranteed_under_nearest_tenth_input_rounding": true
+      },
+      {
+        "weights": {
+          "long_agentic": 2.0,
+          "coding": 1.5,
+          "design": 1.0
+        },
+        "top": [
+          {
+            "model": "gpt-6-astra",
+            "score": 85.852941
+          },
+          {
+            "model": "claude-fable-5.1",
+            "score": 85.829412
+          },
+          {
+            "model": "claude-opus-5.5",
+            "score": 85.041176
+          }
+        ],
+        "winner_guaranteed_under_nearest_tenth_input_rounding": false
+      },
+      {
+        "weights": {
+          "long_agentic": 2.0,
+          "coding": 1.5,
+          "design": 1.5
+        },
+        "top": [
+          {
+            "model": "claude-fable-5.1",
+            "score": 85.694444
+          },
+          {
+            "model": "gpt-6-astra",
+            "score": 85.638889
+          },
+          {
+            "model": "claude-opus-5.5",
+            "score": 85.144444
+          }
+        ],
+        "winner_guaranteed_under_nearest_tenth_input_rounding": false
+      }
+    ]
+  },
+  "20261106": {
+    "models": 46,
+    "strict_reversals": 18,
+    "reversals_robust_to_nearest_tenth_input_rounding": 16,
+    "deployed_winner_margin_lower_bound_throughout_weight_box": "227/160",
+    "corners": [
+      {
+        "weights": {
+          "long_agentic": 1.0,
+          "coding": 1.0,
+          "design": 1.0
+        },
+        "top": [
+          {
+            "model": "gemini-4-neon",
+            "score": 88.4
+          },
+          {
+            "model": "gpt-6.2-astra",
+            "score": 86.528571
+          },
+          {
+            "model": "gpt-6-astra",
+            "score": 85.685714
+          }
+        ],
+        "winner_guaranteed_under_nearest_tenth_input_rounding": true
+      },
+      {
+        "weights": {
+          "long_agentic": 1.0,
+          "coding": 1.0,
+          "design": 1.5
+        },
+        "top": [
+          {
+            "model": "gemini-4-neon",
+            "score": 87.94
+          },
+          {
+            "model": "gpt-6.2-astra",
+            "score": 86.28
+          },
+          {
+            "model": "claude-fable-5.2",
+            "score": 85.526667
+          }
+        ],
+        "winner_guaranteed_under_nearest_tenth_input_rounding": true
+      },
+      {
+        "weights": {
+          "long_agentic": 1.0,
+          "coding": 1.5,
+          "design": 1.0
+        },
+        "top": [
+          {
+            "model": "gemini-4-neon",
+            "score": 88.486667
+          },
+          {
+            "model": "gpt-6.2-astra",
+            "score": 86.886667
+          },
+          {
+            "model": "gpt-6-astra",
+            "score": 85.806667
+          }
+        ],
+        "winner_guaranteed_under_nearest_tenth_input_rounding": true
+      },
+      {
+        "weights": {
+          "long_agentic": 1.0,
+          "coding": 1.5,
+          "design": 1.5
+        },
+        "top": [
+          {
+            "model": "gemini-4-neon",
+            "score": 88.05
+          },
+          {
+            "model": "gpt-6.2-astra",
+            "score": 86.63125
+          },
+          {
+            "model": "gpt-6-astra",
+            "score": 85.44375
+          }
+        ],
+        "winner_guaranteed_under_nearest_tenth_input_rounding": true
+      },
+      {
+        "weights": {
+          "long_agentic": 2.0,
+          "coding": 1.0,
+          "design": 1.0
+        },
+        "top": [
+          {
+            "model": "gemini-4-neon",
+            "score": 87.675
+          },
+          {
+            "model": "claude-fable-5.2",
+            "score": 85.225
+          },
+          {
+            "model": "gpt-6.2-astra",
+            "score": 84.5625
+          }
+        ],
+        "winner_guaranteed_under_nearest_tenth_input_rounding": true
+      },
+      {
+        "weights": {
+          "long_agentic": 2.0,
+          "coding": 1.0,
+          "design": 1.5
+        },
+        "top": [
+          {
+            "model": "gemini-4-neon",
+            "score": 87.311765
+          },
+          {
+            "model": "claude-fable-5.2",
+            "score": 85.217647
+          },
+          {
+            "model": "gpt-6.2-astra",
+            "score": 84.458824
+          }
+        ],
+        "winner_guaranteed_under_nearest_tenth_input_rounding": true
+      },
+      {
+        "weights": {
+          "long_agentic": 2.0,
+          "coding": 1.5,
+          "design": 1.0
+        },
+        "top": [
+          {
+            "model": "gemini-4-neon",
+            "score": 87.794118
+          },
+          {
+            "model": "gpt-6.2-astra",
+            "score": 84.994118
+          },
+          {
+            "model": "claude-fable-5.2",
+            "score": 84.870588
+          }
+        ],
+        "winner_guaranteed_under_nearest_tenth_input_rounding": true
+      },
+      {
+        "weights": {
+          "long_agentic": 2.0,
+          "coding": 1.5,
+          "design": 1.5
+        },
+        "top": [
+          {
+            "model": "gemini-4-neon",
+            "score": 87.444444
+          },
+          {
+            "model": "claude-fable-5.2",
+            "score": 84.883333
+          },
+          {
+            "model": "gpt-6.2-astra",
+            "score": 84.872222
+          }
+        ],
+        "winner_guaranteed_under_nearest_tenth_input_rounding": true
+      }
+    ]
+  }
+}
