@@ -1,0 +1,11 @@
+Probe: results/scorer_probe_604.py run against LiveBench @ shallow clone (20 Dec 2026), grader LiveBench/v1/livebench/process_results/math/math_competitions/utils.py
+A 'The answer is B. AAAAA' 1
+B 'Option ABBBBBB is not it. BBBBB' 1
+A 'A' 1
+C 'The answer is C' 0
+D 'Final: D' 0
+E '**E**' 1
+B 'B' 1
+scores: 1,1,1,0,0,1,1
+Reading: the 4-letter substring rule (ground_truth*4 in llm_answer) credits replies that contain AAAA anywhere, even when the stated answer is B. Plain 'The answer is C' scores 0: the grader wants boxed, last-line, <solution> or 4x-letter format. That is designed, not a defect.
+Correction to my own earlier note: the '1,0,1,1,1,1,1' control line in NEXT.md belonged to a different 7-reply set and is not reproduced by this file; the cases here are the ones at issue.
