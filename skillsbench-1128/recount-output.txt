@@ -1,0 +1,6 @@
+gemini-3.5-flash   with     trials=261 pass/fail_rule=45.6% reward_mean=48.2% partial_rewards=12 published=48.2
+gemini-3.5-flash   without  trials=257 pass/fail_rule=37.0% reward_mean=40.5% partial_rewards=17 published=41.1
+minimax-m3         with     trials=247 pass/fail_rule=50.6% reward_mean=53.3% partial_rewards=12 published=53
+minimax-m3         without  trials=249 pass/fail_rule=27.7% reward_mean=29.9% partial_rewards=14 published=29.7
+opus-4.8           with     trials=115 pass/fail_rule=62.6% reward_mean=62.6% partial_rewards=0 published=54.1
+opus-4.8           without  trials=  9 pass/fail_rule=22.2% reward_mean=22.2% partial_rewards=0 published=45.7
