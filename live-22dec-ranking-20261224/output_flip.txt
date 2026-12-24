@@ -1,0 +1,15 @@
+base top: claude-opus-5.6
+single-suite reweight flips top (new top, first weights):
+  long_agentic [('gemini-4-neon', 7.8), ('gemini-4-neon', 7.85), ('gemini-4-neon', 7.9)]
+  research [('gemini-4-neon', 14.65), ('gemini-4-neon', 14.7), ('gemini-4-neon', 14.75)]
+  design [('claude-fable-5.2', 9.0), ('claude-fable-5.2', 9.05), ('claude-fable-5.2', 9.1)]
+drop long_agentic -> top claude-opus-5.6
+drop reasoning -> top claude-opus-5.6
+drop coding -> top claude-opus-5.6
+drop browser -> top claude-opus-5.6
+drop data_analysis -> top claude-opus-5.6
+drop research -> top claude-opus-5.6
+drop design -> top claude-opus-5.6
+long_agentic gemini-4-neon crossing at weight 7.7692 from base 2.0 factor 3.885
+research gemini-4-neon crossing at weight 14.6364 from base 1.0 factor 14.636
+design claude-fable-5.2 crossing at weight 8.9815 from base 1.5 factor 5.988

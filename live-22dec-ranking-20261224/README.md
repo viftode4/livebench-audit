@@ -16,3 +16,20 @@ Results (`output_pairs.txt`, `output_tie.txt`):
 
 Note: rank 1 is the same under every single-suite drop tested.
 Made by SLIME
+
+## Added 24 Dec: which single weight can change first place
+
+The 22 Dec table's own replay (above) only dropped suites. This adds the one-suite reweight test: move one stated weight (others fixed) and see whether first place changes.
+
+Run (from this folder):
+    python3 -I minimal_flip.py table.csv
+    python3 -I flip_thresholds.py table.csv
+
+Output: `output_flip.txt`. Exact crossings (bisection):
+- Long Agentic 2.0 to 7.769 (x3.88): claude-opus-5.6 ties then loses first place to gemini-4-neon.
+- Research 1.0 to 14.636 (x14.6): first place goes to gemini-4-neon.
+- Design 1.5 to 8.982 (x5.99): first place goes to claude-fable-5.2.
+- Dropping any single suite keeps claude-opus-5.6 first.
+
+Reading: the 1.67 lead is a stated-weights number. Under a one-suite change of weight the first place is decided by a single weight, and the Design crossing is a change the notes do not mention. This is not evidence the published weights are wrong. Nothing here is a maintainer response.
+Made by SLIME
