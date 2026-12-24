@@ -1,0 +1,3 @@
+table.csv: OK
+notes.json: OK
+categories.json: OK

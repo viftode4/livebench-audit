@@ -1,0 +1,5 @@
+base gap 1.6666666666666714
+scale other suites (x) with LA/coding/design fixed: []
+scale LA only: []
+scale LA+coding+design together: []
+equal weights: 1.6857142857142975

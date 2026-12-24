@@ -1,0 +1,17 @@
+pairs within 1.0 point (base): 34
+drop long_agentic: 12 of 34 near pairs change order
+drop reasoning: 9 of 34 near pairs change order
+drop coding: 11 of 34 near pairs change order
+drop browser: 15 of 34 near pairs change order
+drop data_analysis: 9 of 34 near pairs change order
+drop research: 10 of 34 near pairs change order
+drop design: 7 of 34 near pairs change order
+drop none: 0 of 34 near pairs change order
+top claude-opus-5.6 87.361 second gemini-4-neon 85.694 gap 1.667
+long_agentic weight where top two tie (other weights fixed): [7.77]
+reasoning weight where top two tie (other weights fixed): []
+coding weight where top two tie (other weights fixed): []
+browser weight where top two tie (other weights fixed): []
+data_analysis weight where top two tie (other weights fixed): []
+research weight where top two tie (other weights fixed): [14.64]
+design weight where top two tie (other weights fixed): []
